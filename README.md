@@ -24,6 +24,6 @@ Xbox 系のゲームパッド（XInput）でも遊べます。ボタンの割り
 
 ## クレジット・権利
 
-- 「Shadow of the Wyrm」は Julian Day 氏の作品で、MIT ライセンスで公開されています（https://github.com/prolog/shadow-of-the-wyrm）。
+- 「Shadow of the Wyrm」は Julian Day 氏の作品で、MIT ライセンスで公開されています（公式サイト: https://www.shadowofthewyrm.org/index.html 、GitHub: https://github.com/prolog/shadow-of-the-wyrm）。
 - 翻訳の文は原作の文章を日本語に訳したもので、原作と同じ MIT ライセンスに従います。
 - `src/` のプログラムは MIT ライセンスです（`LICENSE`）。
